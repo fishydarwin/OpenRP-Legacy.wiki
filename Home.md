@@ -2,4 +2,4 @@
 
 [W.I.P.] We're rewriting the wiki to be better. Check our support Discord for help!
 
-[https://discord.gg/sRdKSYR]
+https://discord.gg/sRdKSYR
