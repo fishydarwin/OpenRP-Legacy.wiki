@@ -170,6 +170,10 @@ channels:
 
 **VERY IMPORTANT:** You must keep the spacing the same! YAML is a language that is _sensitive to spaces and line breaks_.
 
+Now, you can use OpenRP to reload the chat channels: `/openrp reload chat`.  
+But, I recommend you use a normal reload: `/reload`, or you restart the server, because that way the channel will not show up as "red" when typing into it.  
+Of course, a channel can be still used even if you do not `/reload` or restart.
+
 That is basically it! You know now how to add your own custom channels to OpenRP!
 
 ***
@@ -184,3 +188,25 @@ This is usually a very useful permission node for staff to have.
 > `default`  
 Set this to the channel identifier of the channel you want people to speak in when simply typing in chat without any commands.  
 It's recommended to just use the "in character" channel for this, since it'll make it very easy for people to roleplay fast!
+
+***
+
+> _**I would like the player's character name to be visible, not their username. How do I do this?**_  
+This is very simple. You just need to use the aforementioned `{orpdesc_(field)}` text to have it replaced with a player's field from their character.  
+In much shorter terms, if you use the default configuration for Descriptions, then you can use `{orpdesc_name}` to get a player's character name!
+```yaml
+format: '[IC] &e{orpdesc_name} &fwould say: "{message}&f"'
+```
+
+> _**I cannot see the player's prefix in chat, what's going on?**_  
+For this, we must use the power of Vault and PlaceholderAPI, two amazingly useful plugins that you might need in the future as well!  
+Let's first install Vault. . .  
+https://www.spigotmc.org/resources/vault.34315/  
+and then PlaceholderAPI. . .  
+https://www.spigotmc.org/resources/placeholderapi.6245/  
+Now, all we have to do is install the Vault expansion for PlaceholderAPI, by doing `/papi ecloud download Vault`!  
+After the installation is completed and you follow the instructions in chat, you can use Vault to get a player's prefix & suffix!  
+In OpenRP chat, anywhere you will type `%vault_prefix%` will now be replaced with the player's prefix!
+```yaml
+format: '[IC] %vault_prefix% &e{player} &fwould say: "{message}&f"'
+```
