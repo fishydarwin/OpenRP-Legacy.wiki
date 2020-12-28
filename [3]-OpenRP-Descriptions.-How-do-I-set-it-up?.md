@@ -21,7 +21,7 @@ In fact, you can observe that the `/character` field changer simply auto-complet
 _(requires `check-perm` permission found in Descriptions' config)_  
 This will display the information of a player according to the `description-format` found in Descriptions' config.
 
-> `/character override (user) (field) (value)`
+> `/character override (user) (field) (value)`  
 _(requires `override-perm` permission found in Descriptions' config)_  
 This command can be used by staff to forcefully change one field of a specific player.  
 This is useful if a field is locked, or if a player has set a field to some value that breaks the rules.
