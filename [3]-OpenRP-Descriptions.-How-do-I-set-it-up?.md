@@ -343,7 +343,7 @@ field-manipulation:
 
 ***
 
-> _**I want to have the player's name be visible above their head, how would I do this?**_  
+> _**I want to have the player's character name be visible above their head, how would I do this?**_  
 To do this, we must install two plugins: TAB and PlaceholderAPI.  
 Let's first install TAB...  
 https://www.spigotmc.org/resources/tab-1-5-x-1-16-4.57806/  
