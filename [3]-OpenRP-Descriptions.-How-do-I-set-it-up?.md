@@ -137,7 +137,7 @@ Depending on the `type`, the value can look like this:
 - if `type: contains`, then you must write all the allowed letters/numbers/symbols.  
 For example, if you only wanted players to be able to use numbers, you would type
 ```yaml 
-value: '0123456789'`
+value: '0123456789'
 ```
 - if `type: without`, then you must write all the letters/numbers/symbols which are prohibited.
 For example, if you wanted to let the players type anything BUT exclamation and question marks, you would type 
