@@ -38,7 +38,7 @@ The channel's **identifier** is `in-character` in this case, because it's how Op
 _(e.g. Roll module, Time module)_
 
 This simply refers to one of four features this plugin offers: _Chat, Descriptions, Rolls,_ and _Time._
-The module list can be found in the main configuration, under `enabled:`.
+The module list can be found in the main configuration, under `enabled`.
 
 ***
 
