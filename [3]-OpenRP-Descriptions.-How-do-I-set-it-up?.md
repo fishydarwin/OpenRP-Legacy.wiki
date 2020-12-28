@@ -115,7 +115,7 @@ The `allowed-values` section contains the following:
 Can only be `contains`, `without`, `list`, and `locked`.  
 The type of the value can be summarized like so:  
 - `contains` means that the text you have must only contain the letters/numbers/symbols from `value`.  
-- `without` is the opposite of `contains`, which means the text you supply must NOT contains the letters/numbers/symbols from `value`.  
+- `without` is the opposite of `contains`, which means the text you supply must NOT contain the letters/numbers/symbols from `value`.  
 - `list` is a way of forcing specific values that must be picked by the player, which is to say the player must enter text that can be found in the `value` list.  
 - `locked` means the player is not allowed to change this field whatsoever, and only by using `/character override` the value can get changed.
 
