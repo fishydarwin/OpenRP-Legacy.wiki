@@ -339,7 +339,7 @@ field-manipulation:
       list: '&a&l// &7{value} '
       locked: '&c[LOCKED]'
 ```
-Changing it as simple as changing the text or colours to make them match your server's style!
+> Changing it as simple as changing the text or colours to make them match your server's style!
 
 ***
 
