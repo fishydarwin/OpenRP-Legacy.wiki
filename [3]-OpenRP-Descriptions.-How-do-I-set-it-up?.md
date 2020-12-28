@@ -180,7 +180,7 @@ This text can be set to anything, even if it doesn't match the `allowed-values` 
 
 ***
 
-Now, armed with this knowledge, let's go ahead and create our own *custom* field!
+Now, armed with this knowledge, let's go ahead and create our own *custom* field!  
 The example below is for a custom `realm` field.
 ```yaml
 realm:
