@@ -324,6 +324,25 @@ The description format also supports _PlaceholderAPI_ and _MVdWPlaceholderAPI_, 
 
 ***
 
+> _**Is there a way to change the `/character` field changer?**_  
+Yes, there is! Everything regarding it can be changed from Descriptions' messages.  
+In there, find this configuration section:
+```yaml
+field-manipulation:
+   field-set-format:
+   - ''
+   - '&8[&6{field}&8]'
+   - '{change}'
+   - '&f{value}'
+   change:
+      single: '&a&l[CLICK TO CHANGE]'
+      list: '&a&l// &7{value} '
+      locked: '&c[LOCKED]'
+```
+Changing it as simple as changing the text or colours to make them match your server's style!
+
+***
+
 > _**I want to have the player's name be visible above their head, how would I do this?**_  
 To do this, we must install two plugins: TAB and PlaceholderAPI.  
 Let's first install TAB...  
