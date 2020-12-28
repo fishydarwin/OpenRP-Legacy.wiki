@@ -349,17 +349,19 @@ Let's first install TAB...
 https://www.spigotmc.org/resources/tab-1-5-x-1-16-4.57806/  
 and then PlaceholderAPI...  
 https://www.spigotmc.org/resources/placeholderapi.6245/  
-**Note: TAB will also automatically add other features like a custom tablist etc.**  
+
+> **Note: TAB will also automatically add other features like a custom tablist etc.**  
 **All of these features can be turned off from the TAB config, check the TAB wiki out:**  
 https://github.com/NEZNAMY/TAB/wiki/config.yml  
-Now that we have all the plugins ready, we first want to use `unlimited-prefix-suffix-mode` to turn on armor stands in TAB (Bukkit only).  
+
+> Now that we have all the plugins ready, we first want to use `unlimited-prefix-suffix-mode` to turn on armor stands in TAB (Bukkit only).  
 This will hide the original nametag, letting us change it to a custom one.  
 Find this line in your config.yml _(might be also called `bukkitconfig.yml`)_ for TAB, and change it like so:
 ```yaml
 unlimited-nametag-prefix-suffix-mode:
   enabled: true
 ```
-Now let's go ahead & change the `customtagname` format for every user, by changing it up in `__OTHER__`.
+> Now let's go ahead & change the `customtagname` format for every user, by changing it up in `__OTHER__`.
 ```yaml
 _OTHER_:
     tabprefix: "%vault-prefix%"
@@ -369,4 +371,4 @@ _OTHER_:
     customtabname: "%essentialsnick%"
     customtagname: "%orpdesc_name%"
 ```
-Save this configuration, and then use `/tab reload` on your server! Congratulations, you should now have a player's name set to their character name!
+> Save this configuration, and then use `/tab reload` on your server! Congratulations, you should now have a player's name set to their character name!
