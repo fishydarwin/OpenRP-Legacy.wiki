@@ -86,7 +86,7 @@ This is a permission node that checks whether the player can talk in this chat c
 > `read-perm`  
 This is a permission node that checks whether the player is allowed to read other players' messages sent in the chat channel.
 
-> `color-code-perm`
+> `color-code-perm`  
 This is a permission node that checks whether the player is allowed to use color codes _(e.g. `&0`, `&1`, `&2`, `&a`, `&b` and so on)_ in this specific chat channel (without this permission the color codes get removed).
 
 > `format`  
@@ -99,7 +99,7 @@ This number represents how close a player has to be to you, in blocks, when send
 This is to mimic the obvious fact that speaking does not have an infinite range, and can only be heard by the ones around you.  
 If you want to make a channel that has no range _(e.g. a global out-of-character channel)_ then you can simply remove this line entirely!
 
-> `cooldown`
+> `cooldown`  
 This number represents how many seconds a player has to wait before they are allowed to send a message in this channel again.  
 This can be helpful to prevent spamming.
 
