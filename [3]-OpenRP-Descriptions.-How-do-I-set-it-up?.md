@@ -299,7 +299,7 @@ You can use the new field in other plugins via _PlaceholderAPI_ or _MVdWPlacehol
 
 ***
 
-> _**What about the other stuff from config.yml?**_
+> _**What about the other stuff from config.yml?**_  
 The rest is pretty simple, and is much easier to understand.
 
 > `use-perm`, `override-perm`, `check-perm`  
