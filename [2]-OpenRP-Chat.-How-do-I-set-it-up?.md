@@ -204,7 +204,8 @@ Let's first install Vault. . .
 https://www.spigotmc.org/resources/vault.34315/  
 and then PlaceholderAPI. . .  
 https://www.spigotmc.org/resources/placeholderapi.6245/  
-Now, all we have to do is install the Vault expansion for PlaceholderAPI, by doing `/papi ecloud download Vault`!  
+
+> Now, all we have to do is install the Vault expansion for PlaceholderAPI, by doing `/papi ecloud download Vault`!  
 After the installation is completed and you follow the instructions in chat, you can use Vault to get a player's prefix & suffix!  
 In OpenRP chat, anywhere you will type `%vault_prefix%` will now be replaced with the player's prefix!
 ```yaml
