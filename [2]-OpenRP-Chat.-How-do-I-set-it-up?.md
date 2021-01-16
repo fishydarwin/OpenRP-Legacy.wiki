@@ -28,10 +28,15 @@ channels:
       use-perm: orpchat.default
       read-perm: orpchat.default
       color-code-perm: orpchat.usecolors
-      format: '[IC] &e{player} &fwould say: "{message}&f"'
+      format: '&e{player} &fwould say: "{message}&f"'
       range: 15
       cooldown: 3
-
+      action:
+         symbol: '*'
+         replacement:
+            outside-of-actions: '&f'
+            for-actions: '&e*'
+            
    local-out-of-character:
       display-name: Local OOC
       commands:
@@ -42,6 +47,30 @@ channels:
       read-perm: orpchat.default
       color-code-perm: orpchat.usecolors
       format: '&e[L] &f{player}&8: &7{message}'
+      range: 15
+      cooldown: 3
+      
+   out-of-character:
+      display-name: OOC
+      commands:
+      - ooc
+      - g
+      - global
+      use-perm: orpchat.default
+      read-perm: orpchat.default
+      color-code-perm: orpchat.usecolors
+      format: '&6[G] &f{player}&8: &7{message}'
+      range: 15
+      cooldown: 3
+      
+   action:
+      display-name: Action
+      commands:
+      - me
+      use-perm: orpchat.default
+      read-perm: orpchat.default
+      color-code-perm: orpchat.usecolors
+      format: '&e* &f{player} &e{message}'
       range: 15
       cooldown: 3
 ```
@@ -60,6 +89,11 @@ in-character:
    format: '[IC] &e{player} &fwould say: "{message}&f"'
    range: 15
    cooldown: 3
+   action:
+      symbol: '*'
+      replacement:
+         outside-of-actions: '&f'
+         for-actions: '&e*'
 ```
 
 We can identify the channel by it's identifier, `in-character`.  
@@ -103,22 +137,39 @@ If you want to make a channel that has no range _(e.g. a global out-of-character
 This number represents how many seconds a player has to wait before they are allowed to send a message in this channel again.  
 This can be helpful to prevent spamming.
 
+> `action`  
+This section can be used to implement `*action*`-like messages in your channels!  
+
+The `action` section contains the following:  
+> `symbol`  
+> Represents the symbol you want to use in this specific channel for actions.  
+
+> `replacement`  
+> This section has two required settings:  
+- `outside-of-actions` which is how the text will be colored outside of actions or as soon as it leaves an action  
+- `for-actions` which is how the text will be colored in between the symbols
+
 ***
 
 Now, armed with this knowledge, let's go ahead and create our own _*custom*_ channel!  
-The example below is a global out-of-character channel: 
+The example below is an in-character _yelling_ channel, with a larger range, different format, and new action: 
 ```yaml
-global-out-of-character:
-   display-name: Global OOC
+yelling:
+   display-name: Yelling IC
    commands:
-   - ooc
-   - global
-   - gooc
+   - yell
+   - y
    use-perm: orpchat.default
    read-perm: orpchat.default
    color-code-perm: orpchat.usecolors
-   format: '&6[G] &f{player}&e: &e{message}'
+   format: '&f{player}&a yells &f{message}'
+   range: 40
    cooldown: 12
+   action:
+      symbol: '='
+      replacement:
+         outside-of-actions: '&f'
+         for-actions: '&6='
 ```
 
 Now, let's add our channel to our configuration.  
@@ -138,10 +189,15 @@ channels:
       use-perm: orpchat.default
       read-perm: orpchat.default
       color-code-perm: orpchat.usecolors
-      format: '[IC] &e{player} &fwould say: "{message}&f"'
+      format: '&e{player} &fwould say: "{message}&f"'
       range: 15
       cooldown: 3
-
+      action:
+         symbol: '*'
+         replacement:
+            outside-of-actions: '&f'
+            for-actions: '&e*'
+            
    local-out-of-character:
       display-name: Local OOC
       commands:
@@ -154,18 +210,47 @@ channels:
       format: '&e[L] &f{player}&8: &7{message}'
       range: 15
       cooldown: 3
-
-   global-out-of-character:
-      display-name: Global OOC
+      
+   out-of-character:
+      display-name: OOC
       commands:
       - ooc
+      - g
       - global
-      - gooc
       use-perm: orpchat.default
       read-perm: orpchat.default
       color-code-perm: orpchat.usecolors
-      format: '&6[G] &f{player}&e: &e{message}'
+      format: '&6[G] &f{player}&8: &7{message}'
+      range: 15
+      cooldown: 3
+      
+   action:
+      display-name: Action
+      commands:
+      - me
+      use-perm: orpchat.default
+      read-perm: orpchat.default
+      color-code-perm: orpchat.usecolors
+      format: '&e* &f{player} &e{message}'
+      range: 15
+      cooldown: 3
+
+   yelling:
+      display-name: Yelling IC
+      commands:
+      - yell
+      - y
+      use-perm: orpchat.default
+      read-perm: orpchat.default
+      color-code-perm: orpchat.usecolors
+      format: '&f{player}&a yells &f{message}'
+      range: 40
       cooldown: 12
+      action:
+         symbol: '='
+         replacement:
+            outside-of-actions: '&f'
+            for-actions: '&6='
 ```
 
 **VERY IMPORTANT:** You must keep the spacing the same! YAML is a language that is _sensitive to spaces and line breaks_.
